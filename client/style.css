@@ -349,7 +349,7 @@ nav ul li a:hover {
   color:var(--accent);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 760px) {
 
   nav {
     flex-direction: column;
